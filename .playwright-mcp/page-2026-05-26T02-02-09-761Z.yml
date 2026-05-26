@@ -1,0 +1,161 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4] [cursor=pointer]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: إلى ضيوفنا الكرام
+        - text: To Our Cherished Guest
+      - generic [ref=e8]:
+        - generic [ref=e9]: You Are Invited
+        - generic [ref=e10]:
+          - text: Farida
+          - generic [ref=e11]: "&"
+          - text: Karim
+        - generic [ref=e12]: 7 · 11 · 2026 · Cairo
+      - generic [ref=e14]:
+        - generic: F & K
+    - generic [ref=e15]:
+      - generic [ref=e16]: اضغط الختم لفتح الظرف
+      - text: — Touch the seal to open —
+  - generic:
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+  - generic [ref=e18]:
+    - generic [ref=e19]:
+      - img [ref=e20]
+      - img [ref=e23]
+      - img [ref=e26]
+      - img [ref=e29]
+      - img [ref=e32]
+      - generic [ref=e44]: 𓆑 𓋹 𓊵 𓋹 𓆑
+      - paragraph [ref=e45]: Together with their families
+      - paragraph [ref=e46]: يتشرفون بدعوتكم لحضور حفل زفاف
+      - heading "Farida Hassan & Karim El-Sayed" [level=1] [ref=e47]:
+        - text: Farida Hassan
+        - generic [ref=e48]: "&"
+        - text: Karim El-Sayed
+      - paragraph [ref=e49]: — Invite you to celebrate their marriage —
+      - generic [ref=e50]:
+        - generic [ref=e51]: SATURDAY
+        - generic [ref=e53]: 7th November
+        - generic [ref=e55]: "2026"
+    - generic [ref=e56]:
+      - paragraph [ref=e57]: Counting Down
+      - heading "Until we say \"forever\"" [level=2] [ref=e58]:
+        - text: Until we say
+        - emphasis [ref=e59]: "\"forever\""
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]: "165"
+          - generic [ref=e63]: Days
+        - generic [ref=e64]:
+          - generic [ref=e65]: "13"
+          - generic [ref=e66]: Hours
+        - generic [ref=e67]:
+          - generic [ref=e68]: "27"
+          - generic [ref=e69]: Minutes
+        - generic [ref=e70]:
+          - generic [ref=e71]: "51"
+          - generic [ref=e72]: Seconds
+    - img [ref=e75]
+    - generic [ref=e82]:
+      - paragraph [ref=e83]: Our Story
+      - heading "Two hearts, one journey" [level=2] [ref=e84]
+      - paragraph [ref=e85]:
+        - text: Some stories begin with a single glance, others with a shared laugh that lingers long after the moment has passed. Ours grew slowly, through
+        - emphasis [ref=e86]: countless conversations
+        - text: ", shared dreams, and the quiet certainty that we had found in each other something rare. Today, surrounded by the people we love most, we begin the next chapter."
+      - generic [ref=e87]:
+        - text: ✦ "In all the world, there is no heart for me like yours.
+        - text: In all the world, there is no love for you like
+        - emphasis [ref=e88]: mine
+        - text: ." ✦
+    - generic [ref=e89]:
+      - paragraph [ref=e90]: The Location
+      - heading "Find us here" [level=2] [ref=e91]
+      - iframe [ref=e93]:
+        
+      - paragraph [ref=e94]:
+        - strong [ref=e95]: Four Seasons Hotel Cairo at Nile Plaza
+        - text: 1089 Corniche El Nil, Qasr El Nil
+        - text: Cairo, Egypt
+    - img [ref=e98]
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - img [ref=e105]
+        - paragraph [ref=e108]: Katb El-Ketab
+        - heading "Half past five" [level=3] [ref=e109]
+        - paragraph [ref=e110]:
+          - strong [ref=e111]: The Cleopatra Hall
+          - text: Four Seasons Nile Plaza
+          - text: Cairo
+      - generic [ref=e112]:
+        - img [ref=e113]
+        - paragraph [ref=e119]: Reception & Zaffa
+        - heading "A night of joy" [level=3] [ref=e120]
+        - paragraph [ref=e121]:
+          - strong [ref=e122]: The Grand Ballroom
+          - text: Four Seasons Nile Plaza
+          - text: Dinner, zaffa & dancing
+    - generic [ref=e123]:
+      - paragraph [ref=e124]: Order of the Day
+      - heading "A rhythm to remember" [level=2] [ref=e125]
+      - list [ref=e126]:
+        - listitem [ref=e127]:
+          - generic [ref=e128]: 5:30 PM
+          - generic [ref=e130]: Katb El-Ketab ceremony
+        - listitem [ref=e131]:
+          - generic [ref=e132]: 6:30 PM
+          - generic [ref=e134]: Cocktails & mezze garden
+        - listitem [ref=e135]:
+          - generic [ref=e136]: 8:00 PM
+          - generic [ref=e138]: Zaffa procession & entrance
+        - listitem [ref=e139]:
+          - generic [ref=e140]: 9:00 PM
+          - generic [ref=e142]: Dinner & toasts
+        - listitem [ref=e143]:
+          - generic [ref=e144]: "'til dawn"
+          - generic [ref=e146]: Dancing 'til the sun rises
+    - generic [ref=e147]:
+      - paragraph [ref=e148]: Kindly Respond
+      - heading "Will you join us?" [level=2] [ref=e149]
+      - paragraph [ref=e150]:
+        - text: Your presence is our greatest blessing.
+        - text: Please reply by
+        - emphasis [ref=e151]:
+          - text: the 1
+          - superscript [ref=e152]: st
+          - text: of October
+      - button "RSVP" [ref=e153] [cursor=pointer]
+      - paragraph [ref=e154]: farida-and-karim.com · +20 100 123 4567
+    - contentinfo [ref=e155]:
+      - img [ref=e156]:
+        - generic [ref=e160]: F
+        - generic [ref=e161]: "&"
+        - generic [ref=e162]: K
+      - paragraph [ref=e163]: مع كل الحب
+      - paragraph [ref=e164]: ~ with all our love ~
+      - paragraph [ref=e165]: Farida & Karim · Cairo 2026
+  - generic:
+    - img
